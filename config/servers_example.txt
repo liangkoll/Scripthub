@@ -1,0 +1,3 @@
+192.168.1.100:22:root:password123
+192.168.1.101:22:root:password123
+192.168.1.102:22:admin:admin123
